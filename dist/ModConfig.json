@@ -1,0 +1,19 @@
+{
+  "ModId": "gbfr.transmarvel_wrightstone_picker",
+  "ModName": "GBFRER Transmarvel Wrightstone Picker",
+  "ModAuthor": "Nebu",
+  "ModVersion": "1.0.0",
+  "ModDescription": "Pick exactly which wrightstone(s) Transmarvel forges. Add up to 3 variants of each type (Dread/Vitality/Fortification/Sequestration) - each a legit Main (Lv20) + two sub-traits (Lv15 / Lv10) chosen from that stone's real drop pool - and Transmarvel splits evenly between them (100% / n). By default it also forces Transmarvel to give a wrightstone every time (no sigils); toggle that off in the GUI to keep the vanilla 75/25 split. All combinations are genuine rolls from the vanilla Transmarvel tables. Offline, no install. Set it up with the included GUI (GBFRER Wrightstone Picker.exe). See README.txt.",
+  "ModDll": "",
+  "ModIcon": "",
+  "IsLibrary": false,
+  "ReleaseMetadataFileName": "gbfr.transmarvel_wrightstone_picker.ReleaseMetadata.json",
+  "IgnoreRegexes": [ ".*\\.json" ],
+  "IncludeRegexes": [ "\\.deps\\.json", "\\.runtimeconfig\\.json", "ModConfig\\.json" ],
+  "PluginData": { "GitHubDependencies": { "IdToConfigMap": { "gbfrelink.utility.manager": { "Config": { "UserName": "WistfulHopes", "RepositoryName": "gbfrelink.utility.manager", "UseReleaseTag": true, "AssetFileName": "Mod.zip" }, "ReleaseMetadataName": "gbfrelink.utility.manager.ReleaseMetadata.json" } } } },
+  "IsUniversalMod": false,
+  "ModDependencies": [ "gbfrelink.utility.manager" ],
+  "OptionalDependencies": [],
+  "SupportedAppId": [ "granblue_fantasy_relink.exe", "granblue_fantasy_relink_endless_ragnarok_beta_test.exe", "granblue_fantasy_relink_endless_ragnarok_demo.exe" ],
+  "ProjectUrl": ""
+}
