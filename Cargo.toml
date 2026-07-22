@@ -1,6 +1,6 @@
 [package]
 name = "egui_wrightstone_picker"
-version = "0.1.0"
+version = "1.0.0"
 edition = "2024"
 
 [dependencies]
@@ -12,6 +12,8 @@ serde_json = "1.0.151"
 winresource = "0.1"
 
 [profile.release]
-strip = true
-lto = "thin"
-opt-level = "s"
+# Not size-optimized or stripped: heuristic AV engines are more likely to flag small,
+# stripped, LTO-crushed binaries as "packed". A plain optimized build looks more normal.
+strip = false
+lto = false
+opt-level = 3
